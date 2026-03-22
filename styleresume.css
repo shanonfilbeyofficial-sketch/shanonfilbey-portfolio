@@ -1,0 +1,102 @@
+/* Page Setup */
+body {
+  font-family: "Inter", sans-ser;
+  background-color: #fbfbfb;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Main */
+body {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+h1 {
+  color: #648db3;
+  font-size: 38px;
+  margin-bottom: 5px;
+}
+
+h3 {
+  color: #9b8ec7;
+  margin-top: 5px;
+}
+
+h4,
+h5 {
+  color: #666;
+  margin: 5px 0;
+}
+.header {
+    overflow: hidden;
+}
+
+/* Profile Image */
+img {
+  float: right;
+  border-radius: 12px;
+  margin-left: 20px;
+}
+
+/* Section Titles */
+h2 {
+  color: #648db3;
+  border-left: 5px solid #9b8ec7;
+  padding-left: 10px;
+  margin-top: 35px;
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.7;
+  color: #444;
+}
+
+/* Lists */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+p:first-of-type {
+  background-color: #c4d9ff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* Interests */
+h2 + br + br + p {
+  font-style: italic;
+}
+
+/* conclusions */
+p:last-of-type {
+  margin-top: 30px;
+  font-style: italic;
+  color: #9b8ec7;
+}
+
+/* Back Button */
+.back-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background-color: #648db3;
+  color: #fbfbfb;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background-color: #9b8ec7;
+
